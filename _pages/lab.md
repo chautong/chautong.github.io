@@ -1,5 +1,5 @@
 ---
-last_modified_at: "2026-10-27T21:52:30+00:00"
+last_modified_at: "2026-12-01T22:15:56+00:00"
 title: "CCT Lab"
 permalink: /lab/
 excerpt: "Work with the Computational Communication Technology Lab on people, platforms, public information, and AI in health and politics."
@@ -13,6 +13,11 @@ author_profile: true
   <p>I direct the Computational Communication Technology Lab (CCT). We study how search, social platforms, journalism, and AI shape public information in health and politics.</p>
   <p>Students bring backgrounds in journalism, communication, informatics, computer science, data science, and statistics. They develop research skills through projects that connect these fields.</p>
 </section>
+
+<nav class="page-actions" aria-label="Research code">
+  <a href="https://github.com/cctlab-research">CCT Lab on GitHub <span aria-hidden="true">↗</span></a>
+  <a href="https://github.com/cctlab-research/bertopic-aura-workflow">AURA code <span aria-hidden="true">↗</span></a>
+</nav>
 
 <section class="join-banner">
   <div>
@@ -97,8 +102,8 @@ Students contribute to literature reviews, data collection and coding, analysis,
   <article class="lab-card">
     <div class="lab-card__number" aria-hidden="true">02</div>
     <h3>Krishna Karra</h3>
-    <div class="lab-role">Senior undergraduate researcher · Computer Science</div>
-    <p>Krishna works on computational research infrastructure and the longitudinal audit of Google AI Overviews. He received Missouri’s 2026 Award for Academic Distinction for intellectual curiosity and academic work beyond the classroom.</p>
+    <div class="lab-role">Researcher · Incoming M.S. student in Computer Engineering</div>
+    <p>Krishna works on computational research infrastructure and the longitudinal audit of Google AI Overviews. He has been accepted into the University of Missouri’s M.S. in Computer Engineering program and will begin in Spring 2027. He received Missouri’s 2026 Award for Academic Distinction.</p>
     <a class="lab-profile-link" href="https://engineering.missouri.edu/2026/three-mizzou-engineering-undergrads-receive-campus-awards/">Read the award profile <span aria-hidden="true">↗</span></a>
   </article>
   <article class="lab-card">

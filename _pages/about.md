@@ -1,5 +1,5 @@
 ---
-last_modified_at: "2026-10-25T05:27:39+00:00"
+last_modified_at: "2026-12-01T22:15:56+00:00"
 permalink: /
 title: "Chau Tong"
 excerpt: "Computational communication research on information access, credibility, and inequality in health and politics."

@@ -1,5 +1,5 @@
 ---
-last_modified_at: "2026-10-25T05:01:56+00:00"
+last_modified_at: "2026-12-01T22:15:56+00:00"
 layout: single
 title: "Publications"
 excerpt: "Selected studies and publications by Chau Tong on information access, credibility, health, politics, and computational communication."
@@ -23,7 +23,7 @@ My publications examine how information gains visibility and authority in health
   <article class="contribution-pair__accent" id="credibility"><div class="module-kicker">Credibility and political identity</div><h2>“Fake news” as an accusation</h2><p>Politicized uses of “fake news” were associated with affective polarization. I led the framing and survey design that distinguished accusations against opponents from descriptions of false content, connecting credibility judgments with political identity.</p><div class="paper-meta"><span>First author · Mass Communication and Society · 2020</span><a href="/files/Tong2020.pdf">PDF</a><a href="https://doi.org/10.1080/15205436.2020.1789661">Read article <span aria-hidden="true">↗</span></a></div></article>
 </div>
 
-<article class="method-feature" id="computational-validation"><div class="module-kicker">Computational measurement · 2026</div><h2>What does a topic model contribute?</h2><p>Our AURA demonstration found broad correspondence between model outputs and human coding, with limited additional thematic discovery. The workflow evaluates correspondence, usefulness to experts, and additional discovery separately.</p><div class="paper-meta"><span>First author · International Journal of Qualitative Methods</span><a href="https://doi.org/10.1177/16094069261486252">Read article <span aria-hidden="true">↗</span></a></div></article>
+<article class="method-feature" id="computational-validation"><div class="module-kicker">Computational measurement · 2026</div><h2>What does a topic model contribute?</h2><p>Our AURA demonstration found broad correspondence between model outputs and human coding, with limited additional thematic discovery. The workflow evaluates correspondence, usefulness to experts, and additional discovery separately.</p><div class="paper-meta"><span>First author · International Journal of Qualitative Methods</span><a href="https://doi.org/10.1177/16094069261486252">Read article <span aria-hidden="true">↗</span></a><a href="https://github.com/cctlab-research/bertopic-aura-workflow">Code <span aria-hidden="true">↗</span></a><a href="https://journalism.missouri.edu/2026/11/mizzou-researchers-put-ais-understanding-of-people-to-the-test/">Coverage <span aria-hidden="true">↗</span></a></div></article>
 
 <article class="paper-feature" id="health-information-retrieval">
   <div class="paper-feature__heading"><div class="module-kicker">Computational health communication</div><h2>What does a clinical search term miss?</h2><p class="paper-contribution">The retrieval method recovered relevant health videos expressed in language that clinical search terms missed. I led the design and combined word embeddings, recommendation networks, and human review to improve coverage while assessing relevance.</p></div>
@@ -38,7 +38,7 @@ My publications examine how information gains visibility and authority in health
 
 ## Journal articles · Peer reviewed
 
-1. **Tong, C.**, Eyinla, T., & Bautista, J. R. (2026). Comparing BERTopic outputs with human-coded themes: The Alignment and Usefulness Rating Audit (AURA) workflow for qualitative analysis. *International Journal of Qualitative Methods*. [https://doi.org/10.1177/16094069261486252](https://doi.org/10.1177/16094069261486252)
+1. **Tong, C.**, Eyinla, T., & Bautista, J. R. (2026). Comparing BERTopic outputs with human-coded themes: The Alignment and Usefulness Rating Audit (AURA) workflow for qualitative analysis. *International Journal of Qualitative Methods*. [https://doi.org/10.1177/16094069261486252](https://doi.org/10.1177/16094069261486252) · [Code](https://github.com/cctlab-research/bertopic-aura-workflow)
 2. Shea, A., Omapang, A., Cho, J. Y., Ginsparg, M., Bazarova, N., Winice, H., Kizilcec, R., **Tong, C.**, & Margolin, D. (2025). Beyond ad hominem attacks: A typology of the discursive tactics used when objecting to news commentary on social media. *PLOS ONE*. [https://doi.org/10.1371/journal.pone.0328550](https://doi.org/10.1371/journal.pone.0328550)
 3. Massey, Z., **Tong, C.**, Zhang, T., Wexell, K., Li, Y., & Zhao, J. (2025). Assessing responses to cannabis health warnings among adults in U.S. recreational states. *American Journal of Preventive Medicine*. [https://doi.org/10.1016/j.amepre.2025.107998](https://doi.org/10.1016/j.amepre.2025.107998)
 4. **Tong, C.**, Margolin, D., Niederdeppe, J., Chunara, R., Liu, J., Jih-Vieira, L., & King, A. J. (2025). Colorectal cancer racial equity post volume, content, and exposure: An observational study using Twitter (now X) data. *Journal of Medical Internet Research*. [https://doi.org/10.2196/63864](https://doi.org/10.2196/63864)
